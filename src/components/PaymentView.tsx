@@ -108,7 +108,7 @@ export const PaymentView: React.FC = () => {
             <div className="bg-amber-50/50 border border-amber-100 rounded-[1.5rem] p-6 max-w-xs mx-auto shadow-inner flex flex-col items-center">
               <div className="bg-white p-3 rounded-2xl shadow-sm border border-amber-100 relative group">
                 <img
-                  src="/images/qr-RMK.png"
+                  src={`${import.meta.env.BASE_URL}images/qr-RMK.png`}
                   alt="QRIS Code Rumah Cemilan Kini"
                   className="w-48 h-48 object-contain"
                 />
